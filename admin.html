@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="admin-container">
+    <h1>Admin Dashboard</h1>
+    <h3>Upload a Question</h3>
+
+    <div class="form-box">
+      <input type="text" id="question" placeholder="Enter question"><br>
+      <input type="text" id="optionA" placeholder="Option A"><br>
+      <input type="text" id="optionB" placeholder="Option B"><br>
+      <input type="text" id="optionC" placeholder="Option C"><br>
+      <input type="text" id="correct" placeholder="Correct option (a, b, or c)"><br>
+      <button onclick="addQuestion()">Add Question</button>
+    </div>
+
+    <h3>All Questions</h3>
+    <ul id="questionList"></ul>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
